@@ -5,9 +5,9 @@ spring:
 # Database information
 
   datasource:
-    url: jdbc:postgresql://aws-0-ap-southeast-2.pooler.supabase.com:5432/postgres
-    username: postgres.rulswdcnyrkxpbmcpowy
-    password: oSNVh775ohjRQK2N
+    url: ${DATABASE_URL}
+    username: ${DATABASE_USERNAME}
+    password: ${DATABASE_PASSWORD}
 
 # Hibernate ORM Configuration
 
