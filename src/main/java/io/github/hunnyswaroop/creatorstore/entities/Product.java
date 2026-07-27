@@ -23,7 +23,7 @@ public class Product {
 
     @Id // putting a constraint at the field level id in hibernate to make id as PK in our db
     @GeneratedValue(strategy = GenerationType.IDENTITY) //telling our db to generate a value with maintaining a proper sequence, automatically for the id's which can act as PK for ID
-    private Long  id;
+    private Long  id; //unique identifier
 
     @NotBlank(message = "Please Provide Product Name")
     @Column (nullable = false)
