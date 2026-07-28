@@ -15,7 +15,7 @@ import lombok.*;
 @Builder
 public class OrderItemRequest {
 
-    @NotEmpty(message = "Product Id is Required")
+    @NotNull(message = "Product Id is Required")
     private Long productId;
 
     @NotNull(message = "Quantity is required")
