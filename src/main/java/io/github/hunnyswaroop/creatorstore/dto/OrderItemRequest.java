@@ -5,7 +5,7 @@ import jakarta.validation.constraints.NotEmpty;
 import jakarta.validation.constraints.NotNull;
 import lombok.*;
 
-//This Class is representing a simplified version of OrderItem Class, we need this bcoz when the user is making request they are going to just pass the orderItem request inside bigger order object.
+//This Class is representing a simplified version of OrderItem Class, we need this as when the user is making request they are going to just pass the orderItem request inside bigger order object.
 
 
 @Getter
